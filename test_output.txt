@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\Users\seanr\Downloads\axiom_zero3\test_run.py", line 7, in <module>
+    from axiom_zero import AxiomZero
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\__init__.py", line 7, in <module>
+    from axiom_zero.environment.verification_env import VerificationEnvironment
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\environment\__init__.py", line 1, in <module>
+    from axiom_zero.environment.verification_env import VerificationEnvironment
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\environment\verification_env.py", line 3, in <module>
+    import gymnasium as gym
+ModuleNotFoundError: No module named 'gymnasium'
+Warning: transformers not installed. Run: pip install transformers
+Warning: lean-dojo not installed. Install with: pip install lean-dojo
+Error running Axiom Zero: No module named 'gymnasium'

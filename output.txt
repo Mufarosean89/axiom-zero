@@ -1,0 +1,17 @@
+Warning: transformers not installed. Run: pip install transformers
+Warning: lean-dojo not installed. Install with: pip install lean-dojo
+Traceback (most recent call last):
+  File "C:\Users\seanr\Downloads\axiom_zero3\test_run.py", line 6, in <module>
+    from axiom_zero import AxiomZero
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\__init__.py", line 1, in <module>
+    from axiom_zero.axiom_zero import AxiomZero
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\axiom_zero.py", line 6, in <module>
+    from axiom_zero.verifier.leandojo_verifier import LeanDojoVerifier, LEANDOJO_AVAILABLE
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\verifier\leandojo_verifier.py", line 12, in <module>
+    class LeanDojoVerifier:
+    ...<115 lines>...
+            return -1.0
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\verifier\leandojo_verifier.py", line 73, in LeanDojoVerifier
+    def get_tactic_state(self, lean_code: str, position: Pos) -> Optional[str]:
+                                                         ^^^
+NameError: name 'Pos' is not defined

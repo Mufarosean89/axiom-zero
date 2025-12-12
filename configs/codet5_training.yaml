@@ -1,0 +1,20 @@
+# CodeT5 Fine-tuning Configuration
+
+# Model selection
+model_name: "Salesforce/codet5-base" # Options: codet5-base, codet5-large, codet5p-770m
+
+# Output configuration
+output_dir: "models/codet5_code2spec"
+
+# Training parameters
+num_epochs: 3
+batch_size: 8
+learning_rate: 5e-5
+
+# Data source
+data_source: "synthetic" # Options: synthetic, leandojo, file
+data_file: null # Path to custom training data (if using "file" source)
+
+# Data augmentation
+create_variations: true
+max_training_samples: 10000

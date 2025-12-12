@@ -1,0 +1,31 @@
+Direct Axiom Zero Test
+=====================
+Step 1: Importing modules
+SUCCESS: Imported AxiomZero
+Step 2: Initializing AxiomZero with mock verifier
+SUCCESS: AxiomZero initialized
+Step 3: Running simple verification
+ERROR: new(): data must be a sequence (got ProofState)
+Traceback (most recent call last):
+  File "C:\Users\seanr\Downloads\axiom_zero3\direct_test.py", line 26, in <module>
+    result = axiom_zero.verify_code(python_code)
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\axiom_zero.py", line 149, in verify_code
+    trajectory = self.proof_agent.search_proof(
+        initial_state=initial_state,
+    ...<2 lines>...
+        temperature=0.1
+    )
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\agent\proof_agent.py", line 130, in search_proof
+    action = self._select_action_mcts(current_state, available_tactics, temperature)
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\agent\proof_agent.py", line 176, in _select_action_mcts
+    action_idx, _ = self.mcts.search(state, env)
+                    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\agent\mcts.py", line 78, in search
+    value = self._expand_node(node, environment)
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\agent\mcts.py", line 95, in _expand_node
+    policy_logits, value = self.neural_network.predict(node.state)
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\seanr\Downloads\axiom_zero3\axiom_zero\agent\neural_network.py", line 85, in predict
+    state_tensor = torch.FloatTensor(state).to(self.device)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^
+TypeError: new(): data must be a sequence (got ProofState)

@@ -1,0 +1,6 @@
+Starting debug import test
+Attempting to import axiom_zero.axiom_zero
+Successfully imported AxiomZero
+Attempting to create AxiomZero instance
+Successfully created AxiomZero instance
+Debug test completed

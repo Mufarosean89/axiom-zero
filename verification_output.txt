@@ -1,0 +1,6 @@
+Axiom Zero Simple Verification Test
+========================================
+Importing AxiomZero...
+Warning: transformers not installed. Run: pip install transformers
+Warning: lean-dojo not installed. Install with: pip install lean-dojo
+Error: 'charmap' codec can't encode character '\u2713' in position 0: character maps to <undefined>
